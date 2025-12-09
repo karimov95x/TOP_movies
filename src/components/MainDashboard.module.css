@@ -1,0 +1,23 @@
+.container {
+  padding: 20px;
+  background-color: rgb(56, 56, 56);
+  border-radius: 8px;
+}
+
+.title {
+  color: rgb(185, 183, 189);
+  border-bottom: 2px solid #ddd;
+}
+
+.list {
+  list-style-type: none;
+  padding: 0;
+}
+
+.item {
+  background: rgb(0, 0, 0);
+  margin: 10px 0;
+  padding: 10px;
+  border-radius: 5px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
